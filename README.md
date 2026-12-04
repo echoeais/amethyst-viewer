@@ -24,6 +24,28 @@ Each release on the [Releases](../../releases) page provides:
   <img src="screenshots/start.jpg" alt="Start screen" height="300">
 </p>
 
+## ChroMapper plugin
+
+The [ChroMapper](https://github.com/Caeden117/ChroMapper) plugin `Amethyst-Viewer-Sync.dll`
+opens the map you are editing in Amethyst Viewer, so you can watch the bot play your work in
+progress beside the editor.
+
+1. Put `Amethyst-Viewer-Sync.dll` in the `Plugins` folder next to `ChroMapper.exe` (with the CM
+   Launcher, under its `chromapper` folder) and restart ChroMapper.
+2. In the editor, press <kbd>Tab</kbd> to show the sidebar and click the Amethyst Viewer button.
+
+   <img src="screenshots/chromapper-button.png" alt="The Amethyst Viewer button in ChroMapper's sidebar" height="300">
+
+3. Check **Open in Amethyst Viewer**. If you installed the viewer with the installer, leave
+   **Amethyst Viewer path** empty; if you use the archive, enter the path of its
+   `Amethyst Viewer.exe` or choose it with **Browse...**.
+
+   <img src="screenshots/chromapper-options.png" alt="The plugin's options" width="480">
+
+From then on, opening a difficulty in the editor starts the viewer with it, and each save (not
+autosaves) reloads the map there. The viewer follows the editor's playback: it plays, pauses,
+seeks and changes speed as the editor does.
+
 ## Usage policy
 
 Amethyst only computes replays locally. It never submits replays or scores and never makes a
